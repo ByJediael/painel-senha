@@ -1,0 +1,49 @@
+# Dependencies
+node_modules
+npm-debug.log*
+
+# Next.js build output
+.next
+out
+
+# Environment files (never include secrets in the image)
+.env
+.env.local
+.env*.local
+.env.production
+
+# Version control
+.git
+.gitignore
+
+# Editor and OS files
+.DS_Store
+.vscode
+*.swp
+*.swo
+Thumbs.db
+
+# Documentation
+*.md
+README*
+
+# Tests and coverage
+coverage
+__tests__
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Coolify / Docker artifacts
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# CI/CD
+.github
+.gitlab-ci.yml
+
+# Supabase local dev
+supabase/.branches
+supabase/.temp
